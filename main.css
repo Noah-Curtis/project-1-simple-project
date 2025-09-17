@@ -1,0 +1,115 @@
+body {
+
+}
+
+/* Mobile first styling */
+section.container {
+    border: 10px solid black;
+    padding: 10px;
+    font-size: 40px;
+
+    header {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+        margin: 40px;
+
+        .logo {
+            background-color: darkgray;
+            height: 50px;
+            width: 50px;
+            border-radius: 25px;
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+
+            a {
+                text-decoration: none;
+                background-color: lightgray;
+                padding: 10px;
+                border-radius: 5px;
+                color: white;
+
+                &:hover {
+                    background-color: darkgray;
+                }
+            }
+        }
+    }
+
+    section.hero {
+        img {
+            width: 100%;
+        }
+
+        div.content {
+            font-size: 60px;
+            color: orange;
+            justify-content: center;
+        }
+    }
+
+    section.bg-image {
+        background-color: red;;
+    }
+
+    section.products {
+        border: 10px solid blue;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: space-between;
+
+        div.product {
+            border: 1px solid black;
+
+            &.highlighted {
+                border-width: 10px;
+                border-style: solid;
+            }
+
+            &:nth-child(3) {
+            border-width: 10px;
+            border-style: solid;
+        }
+            .top-line {
+                margin-top: 10px;
+                display: flex;
+                justify-content: space-between;
+            }
+            img {
+                width: 100%;
+            }
+        }
+    }
+}
+
+/* overrides for tablet and up */
+@media screen and (min-width: 580px) {
+    section.container {
+        border-color: orange;
+
+        section.products {
+            flex-direction: row;
+            flex-wrap: wrap;
+
+            .product {
+                width: 48%;
+            }
+        }
+    }
+}
+
+/* overrides for desktop and up */
+@media screen and (min-width: 1100px) {
+    section.container {
+        section.products {
+            .product {
+                width: 32%;
+            }
+        }
+    }
+}
